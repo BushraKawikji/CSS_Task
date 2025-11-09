@@ -1,0 +1,57 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Stack Sans Headline", sans-serif;
+}
+
+body {
+    background-color: #1ABC9C;
+}
+
+.login-card {
+    background-color: white;
+    width: 25%;
+    margin: auto;
+    padding: 25px;
+}
+
+.user-login {
+    text-align: center;
+    font-size: 25px;
+    margin: 20px;
+}
+
+.username, .password {
+    color: #1ABC9C;
+}
+
+input {
+    width: 90%;
+    border: none;
+    border-bottom: 1px solid black;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+input:focus {
+    border-color: #1ABC9C;
+}
+
+.submit-btn {
+    height: 40px;
+    background-color: #1ABC9C;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    border-radius: 2px;
+    border: 1px solid black;
+}
+
+.forgot-btn {
+    background: none;
+    border: none;
+    color: #828282;
+    display: block;
+    margin: auto;
+}

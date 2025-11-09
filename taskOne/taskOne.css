@@ -1,0 +1,17 @@
+table {
+    margin: auto;
+}
+
+div {
+    text-align: center;
+}
+
+th {
+    background-color: yellow;
+    text-align: right;
+}
+
+#ninjaA {
+    background-color: pink;
+    text-align: center;
+}
